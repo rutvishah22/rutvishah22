@@ -1,17 +1,18 @@
 # Hi, I'm Rutvi Shah 👋
 
-AI Engineer focused on building production-ready LLM systems and intelligent applications.
+AI-native generalist working across applied AI, automation, product and GTM.
 
-I work on turning language models into reliable, real-world features — designing RAG pipelines, multi-step workflows, and backend systems that prioritize performance, accuracy, and usability.
+With a background in computer engineering, I build AI-powered applications and workflows, explore product ideas and think about how they reach the people they’re built for.
 
+My experience spans GenAI and backend engineering, RAG systems, automation and go-to-market. I enjoy connecting the technical decisions with the user need behind them.
 ---
 
-##  What I Do
+## What I Work On
 
-- Build LLM-powered applications and AI agents  
-- Design Retrieval-Augmented Generation (RAG) systems  
-- Improve reliability through evaluation and feedback loops  
-- Develop backend systems for AI-driven products  
+- Applied AI: LLM applications, agents and RAG pipelines
+- Automation: Workflows that connect information, tools and actions
+- Product: Taking ideas from problem discovery to working prototypes
+- GTM: Research, technical storytelling and product distribution  
 
 ---
 
