@@ -3,8 +3,8 @@
 AI-native generalist working across applied AI, automation, product and GTM.
 
 With a background in computer engineering, I build AI-powered applications and workflows, explore product ideas and think about how they reach the people they’re built for.
-
 My experience spans GenAI and backend engineering, RAG systems, automation and go-to-market. I enjoy connecting the technical decisions with the user need behind them.
+
 ---
 
 ## What I Work On
